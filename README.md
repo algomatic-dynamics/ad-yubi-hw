@@ -1,8 +1,16 @@
 # AD YUBI
 
-**AD YUBI** is Algomatic Dynamics’ independent adaptation of [YUBI (Yielding Universal Bidigital Interface)](https://github.com/Toyota/yubi-hw), the open-source hardware developed by Toyota Motor Corporation’s Frontier Research Center.
+<p align="center">
+  <img src="media/ad-yubi-glove-and-gripper.png" alt="AD YUBI Glove (back) and AD YUBI Gripper (front) by Algomatic Dynamics" width="800">
+</p>
 
-Algomatic Dynamics modified the original designs to create the **AD YUBI Glove** for collecting human demonstrations and the **AD YUBI Gripper** for reproducing those movements on a robot.
+**This is AD YUBI.**
+
+Built on [YUBI](https://github.com/Toyota/yubi-hw), an open-source data collection system for Physical AI developed by the AI Robot Association (AIRoA), Toyota Motor Corporation’s Frontier Research Center, and the National Institute of Advanced Industrial Science and Technology (AIST).
+
+The AD YUBI Glove (back) and AD YUBI Gripper (front), reimagined by Algomatic Dynamics.
+
+**Make it yours. See what you can teach a robot.**
 
 > **AD YUBI Glove and AD YUBI Gripper are products of Algomatic Dynamics. Neither is an official product of, or endorsed or certified by, Toyota Motor Corporation or the AI Robot Association (AIRoA).**
 
