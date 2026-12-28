@@ -1,22 +1,24 @@
-# YUBI - Yielding Universal Bidigital Interface
+# AD YUBI
 
-### Open Source Hardware for Dexterous Manipulation
+**AD YUBI** is Algomatic Dynamics’ independent adaptation of [YUBI (Yielding Universal Bidigital Interface)](https://github.com/Toyota/yubi-hw), the open-source hardware developed by Toyota Motor Corporation’s Frontier Research Center.
 
-<p align="center">
-  <a href="https://global.toyota/en/mobility/frontier-research/" target="_blank">
-    <img src="media/frc-logo-yoko.png" alt="Frontier Research Center, Toyota Motor Corporation" height="250">
-  </a>
-</p>
+Algomatic Dynamics modified the original designs to create the **AD YUBI Glove** for collecting human demonstrations and the **AD YUBI Gripper** for reproducing those movements on a robot.
+
+> **AD YUBI Glove and AD YUBI Gripper are products of Algomatic Dynamics. Neither is an official product of, or endorsed or certified by, Toyota Motor Corporation or the AI Robot Association (AIRoA).**
+
+We thank the teams at Toyota and AIRoA and all [original YUBI contributors](#original-yubi-contributors) for making this work available to the community.
+
+[AD YUBI hardware repository](https://github.com/algomatic-dynamics/ad-yubi-hw) · [Original YUBI project](https://yubi.airoa.io/) · [AD YUBI announcement (Japanese)](https://prtimes.com/main/html/rd/p/000000005.000186966.html)
+
+## Original YUBI hardware
+
+The images below show the original YUBI system and are included for reference.
 
 <p align="center">
   <img src="media/teaser_v3.png" alt="YUBI Overview" width="600">
 </p>
 
-🌐 **Project page:** [yubi.airoa.io](https://yubi.airoa.io/)
-
-**YUBI** is a finger-driven dexterous manipulation system developed by Frontier Research Center, Toyota Motor Corporation.
-
-## Part Overview
+### Part Overview
 
 <p align="center">
   <img src="media/YUBI_part_names.png" alt="YUBI Part Names" width="600">
@@ -80,7 +82,7 @@ Commercial manufacturing and sale of products based on YUBI are permitted
 subject to CERN-OHL-W v2. See the [Commercial Use Guidelines](COMMERCIAL.md)
 for practical guidance.
 
-## Contributors
+## Original YUBI Contributors
 
 | Name | Affiliation | Role |
 |------|-------------|------|
@@ -94,7 +96,7 @@ for practical guidance.
 | Masayoshi Tsuchinaga | Frontier Research Center, Toyota Motor Corporation | Core Maintainer |
 | Yusuke Mizuoka | Frontier Research Center, Toyota Motor Corporation | Maintainer |
 
-## Citation
+## Citation for the Original YUBI Project
 
 If you use YUBI in your research, please cite:
 
@@ -115,3 +117,5 @@ If you use YUBI in your research, please cite:
 This project is licensed under the [CERN Open Hardware Licence Version 2 - Weakly Reciprocal (CERN-OHL-W v2)](LICENSE).
 
 Copyright 2026 Toyota Motor Corporation
+
+README modified by Algomatic Dynamics on 2026-12-28 to identify this fork and distinguish AD YUBI from the original project.
