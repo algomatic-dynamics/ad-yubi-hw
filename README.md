@@ -47,26 +47,32 @@ The images below show the original YUBI system and are included for reference.
 
 ```
 .
-├── STEP/
-│   ├── glove/       # YUBI Glove (teleoperation device) STEP files
-│   ├── gripper/     # YUBI Gripper (robot-mounted, DYNAMIXEL) STEP files
-│   ├── portable/    # Portable data collection rig STEP files
-│   └── flange/      # Flange STEP files
-├── STL/
-│   ├── glove/                  # YUBI Glove STL files (for 3D printing)
-│   ├── gripper/                # YUBI Gripper STL files (for 3D printing)
-│   ├── portable/               # Portable data collection rig STL files
-│   ├── stationary/             # Stationary data collection desk STL files
-│   └── flange/                 # Flange STL files
+├── MCAD/                       # Mechanical CAD and 3D printing files
+│   ├── glove/
+│   │   ├── STEP/
+│   │   └── STL/
+│   ├── gripper/
+│   │   ├── STEP/
+│   │   └── STL/
+│   └── accessories/
+│       ├── brackets/
+│       │   ├── STEP/
+│       │   └── STL/
+│       ├── portable/
+│       │   ├── STEP/
+│       │   └── STL/
+│       └── stationary/
+│           ├── STEP/           # Reserved; no STEP files yet
+│           └── STL/
 ├── docs/
-│   ├── BOM/                    # Bill of Materials (CSV)
+│   ├── BOM/                    # Bills of materials (Markdown)
 │   └── AssemblyInstruction/    # Assembly guides (PDF)
 └── media/                      # Images for documentation
 ```
 
 ## Supported Robot Flanges
 
-The `flange/` directories provide the parts for mounting the YUBI Gripper to a robot arm. Each supported arm uses a robot-specific flange together with a YUBI-side attachment, as listed below.
+The [brackets directory](MCAD/accessories/brackets/) contains the parts for mounting the YUBI Gripper to a robot arm. Each supported arm uses a robot-specific flange together with a YUBI-side attachment, as listed below.
 
 | Robot arm | Flange | YUBI-side attachment |
 |-----------|--------|----------------------|
@@ -77,7 +83,7 @@ The `flange/` directories provide the parts for mounting the YUBI Gripper to a r
 ## Getting Started
 
 1. Check the [Bill of Materials](docs/BOM/) to source the required components.
-2. 3D print parts using files in the [STL](STL/) directory.
+2. Print the parts from the STL folder for your [Glove](MCAD/glove/STL/), [Gripper](MCAD/gripper/STL/), or [mounting brackets](MCAD/accessories/brackets/STL/). For data collection rigs, see the [portable](MCAD/accessories/portable/STL/) or [stationary](MCAD/accessories/stationary/STL/) STL files.
 3. Follow the [Assembly Instructions](docs/AssemblyInstruction/) to build the hardware.
 
 ## Related Repository
